@@ -1,0 +1,271 @@
+body {
+    font-family: 'Work Sans', sans-serif;
+}
+
+button {
+    cursor: pointer;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: 'Anton', sans-serif;
+    color: #151C22;
+}
+
+header {
+    padding: 0 20px;
+    color: #ffffff;
+}
+
+
+.header-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+
+.nav-ul1, .nav-ul2 {
+    padding: 0 10px 0 10px;
+    display: flex;
+    list-style: none;
+}
+
+.nav-ul1 a {
+    color: #151C22;
+    font-size: 16px;
+    text-decoration: none;
+    padding: 12px;
+    transition: all 0.3s ease;
+}
+.nav-ul1 a:hover {
+    background-color: #151C22;
+    color: #ffffff;
+    padding: 10px 15px 10px 15px;
+    transition: all 0.3s ease;
+}
+
+header h1 {
+    display: flex;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    align-self: center;
+    font-weight: 300;
+    font-size: 2rem;
+}
+
+.nav-img-list img {
+    padding: 0 25px 0 25px;
+    height: 24px;
+    width: auto;
+    vertical-align: middle;
+}
+
+footer {
+    display: flex;
+    background-color: #151C22;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer h3 {
+    color: #fff;
+    font-size: 2.5rem;
+    font-weight: 500;
+}
+
+.footer-nav {
+    display: flex;
+    flex-direction: row;
+    margin: 20px;
+}
+
+.footer-nav ul {
+    display: flex;
+    flex-direction: row;
+}
+
+footer nav li a {
+    margin: 0px 20px;
+    color: #fff;
+    text-decoration: none;
+}
+
+footer nav li {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    font-size: 25px;
+    color: #fff;
+}
+
+footer nav img {
+    height: 40px;
+    width: auto;
+    margin: 20px;
+}
+
+.sec1 {
+    margin-top: 50px;
+    gap: 20px;
+    display: flex;
+    flex-direction: row;
+}
+
+.sec1 figure {
+    display: flex;
+    flex-direction: column;
+    margin-left: 130px;
+}
+
+.pictures-wrap1 {
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    align-items: center;
+    gap: 60px;
+}
+.main-pic {
+    height: 650px;
+}
+
+.pictures-wrap2 {
+    display: flex;
+    position: relative;
+    left: 11%;
+    flex-direction: row;
+    align-items: center;
+    align-content: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+.pictures-wrap2 img {
+    height: 147px;
+}
+
+.sec1 aside {
+    width: 1000px;
+    display: flex;
+    background-color: #F1F2F4;
+    max-height: 833px;
+    align-items: center;
+    align-content: center;
+    justify-content: start;
+}
+
+.wrap-all {
+    font-size: 20px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 500px;
+}
+
+.wrap-all p {
+    font-weight: 300;
+}
+.aside-hd {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.wrap-all button {
+    padding: 25px 50px;
+    color: #fff;
+    background-color: #151C22;
+    font-weight: 700;
+    margin-top: 20px;
+    font-size: 18px;
+    max-width: 220px;
+}
+.cost {
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+.size-wrap {
+    font-weight: 300;
+}
+.size-wrap span {
+    padding: 15px 20px 0px 0px;
+}
+
+.bold-span {
+    font-weight: 500;
+}
+
+.colors-wrap {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+}
+.colors-wrap img {
+    height: 25px;
+}
+.elipse-border {
+    position: absolute;
+    height: 30px;
+    width: 30px;
+    top: 47.9%;
+    left: 47.75%;
+}
+
+
+.sec2 {
+    margin: 130px 80px;
+}
+
+.sec2-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;      
+    margin-bottom: 20px;
+}
+
+.sec2-sp {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.sec2-head a {
+    font-size: 26px;
+    text-decoration: underline;
+    text-underline-offset: 7px;
+    font-weight: 500;
+    color: #151C22;
+    margin-bottom: 50px;
+}
+
+
+.sec2-body {
+    display: flex;
+    justify-content: space-between; 
+    gap: 40px;                     
+}
+
+.sec2-body figure {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    flex: 1;               
+}
+
+.sec2-body img {
+    width: 100%;           
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.product-name {
+    margin-top: 15px;
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.cost {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 5px;
+}
